@@ -25,4 +25,3 @@ This repository contains R scripts for the transcriptomic analysis pipeline, org
 - Comparative analysis: ZversusG.R
 - Visualization: DEG Plots.R, Top DEGheatmap_Z.R, UpsetPlots_Z.R, UpsetPlots_G.R, PCA.R
 
-See the table below for a full script-to-purpose mapping.
